@@ -99,3 +99,19 @@ O servidor local ajuda o navegador a carregar o catálogo e os módulos JavaScri
 Os preços ajudam a ter uma ideia de quanto o PC sairia. Estão em reais, sem frete, e algumas ofertas já passaram. Se for montar o PC de verdade, vale olhar a ficha do fabricante e conferir detalhes como a versão da BIOS, o espaço para os cabos e onde o radiador vai ficar. As fotos na montagem dão uma ideia da posição das peças, e a lista de atividades mostra uma estimativa baseada nas especificações.
 
 O login, o formulário de contato e a compra são só para testar como o site funciona. O carrinho, os ajustes de acessibilidade e as montagens salvas ficam no navegador que você usou. [Créditos das fotos e referências](entrega-final/docs/referencias.md)
+
+## O que diferencia o GGTECH
+
+Pensei no GGTECH para quem quer montar o primeiro PC e ainda está aprendendo o nome das peças. A ideia é que você consiga entender o que está escolhendo antes de fechar uma configuração.
+
+- **O 3D leva direto às peças.** Clique na placa de vídeo dentro do gabinete e já aparecem modelos, fotos e preços daquela categoria. Na vista explodida, as peças se afastam para você ver onde cada uma fica.
+- **Dá para começar só com uma ideia do uso e do orçamento.** Se você quer um PC para estudar e ainda está aprendendo sobre hardware, a montagem guiada sugere uma configuração. Depois, dá para abrir essa mesma lista na montagem manual e trocar o que quiser.
+- **O aviso ajuda a entender o erro.** Se você combinar um processador AM5 com uma placa-mãe AM4, o simulador aponta a diferença de encaixe. Se ficar na dúvida sobre o que é um socket, o glossário explica o termo no próprio site.
+
+## Valor do site
+
+Se eu fosse vender o GGTECH hoje, pediria **R$ 4.000** pela versão atual, com o código e as instruções para colocar o site no ar.
+
+Cheguei a esse valor pensando no trabalho de ligar o gabinete 3D, o catálogo e o simulador. Dá para clicar numa peça do gabinete, pesquisar modelos e testar a montagem inteira no mesmo lugar. Se você trocar o processador, por exemplo, o site atualiza o preço e avisa se ele não encaixar na placa-mãe escolhida. Também considerei o trabalho de adaptar a interface para celular, deixar os controles acessíveis pelo teclado e oferecer opções como fonte maior e tema claro ou escuro.
+
+**A melhor hora de descobrir que duas peças não encaixam é antes de comprá-las.**
