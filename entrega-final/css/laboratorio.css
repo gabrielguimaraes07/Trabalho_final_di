@@ -582,22 +582,38 @@ button.botao-primario:not(:disabled):hover {
     transition: inline-size .15s ease, block-size .15s ease, box-shadow .15s ease;
   }
 
-  @media (hover: hover) {
-    :root:not([data-reduzir-movimento="true"]) .estoque-produto {
-      transition: transform .2s ease, border-color .2s ease;
-    }
-
+  @media (hover: hover) and (pointer: fine) {
     :root:not([data-reduzir-movimento="true"]) .estoque-produto img {
       transition: transform .25s ease;
     }
 
     :root:not([data-reduzir-movimento="true"]) .estoque-produto:hover {
-      transform: translateY(-2px);
       border-color: var(--field-line);
     }
 
     :root:not([data-reduzir-movimento="true"]) .estoque-produto:hover img {
       transform: scale(1.035);
+    }
+  }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  :root:not([data-reduzir-movimento="true"]) :is(
+    .builds-cartao, .estoque-produto, .sim-card, .cartao-peca, .produto-resumo,
+    .montador-opcoes > label, .guia-lista > details, .glossario-definicao:has(details)
+  ) {
+    transition: translate .2s ease, box-shadow .2s ease, border-color .2s ease, background-color .18s ease;
+
+    &:has(:focus-visible) {
+      translate: 0 -6px;
+      box-shadow: 0 12px 24px -14px rgb(0 0 0 / .65);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        translate: 0 -6px;
+        box-shadow: 0 12px 24px -14px rgb(0 0 0 / .65);
+      }
     }
   }
 }
