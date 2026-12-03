@@ -73,19 +73,6 @@ No celular, a barra acompanha o total durante a rolagem. **Resumo** leva direto 
 
 Os testes passaram pelo teclado, por telas grandes e pequenas, pelo texto ampliado a 200% e pelo contraste. Também foram conferidos a comparação, o carrinho e a opção de abrir e salvar montagens. Na revisão mais recente, os testes no Chromium foram de 320 a 1.440 px. Eles incluíram o menu pelo teclado, o giro do gabinete com mouse e toque simulado, os filtros, o glossário, a fonte local e a troca de temas. A imagem de reserva e a opção de movimento reduzido também foram conferidas. [Testes do projeto](entrega-final/docs/auditoria.md) · [Contraste atual](entrega-final/docs/wcag-contraste.md) · [Como usei IA](entrega-final/docs/registro-ia.md)
 
-## Como rodar no seu computador
-
-1. No GitHub, use **Code** e **Download ZIP**. Extraia o arquivo e abra a pasta do projeto no VS Code.
-2. Escolha `entrega-final/index.html` ou `entrega-parcial/index.html`. Com a extensão Live Server instalada, clique com o botão direito no arquivo e escolha **Open with Live Server**.
-
-Se preferir usar Python, abra o terminal na pasta que contém `entrega-parcial/` e `entrega-final/` e rode o comando abaixo.
-
-```sh
-python -m http.server 8765
-```
-
-O servidor local ajuda o navegador a carregar o catálogo e os módulos JavaScript. A parcial carrega o Three.js pela internet. Na final, a biblioteca vem junto com o projeto. Com o servidor rodando, abra uma das versões no navegador. [Parcial no localhost](http://localhost:8765/entrega-parcial/) · [Final no localhost](http://localhost:8765/entrega-final/)
-
 ## Onde mexer no código
 
 - **HTML.** `index.html` é a página inicial, `estoque.html` é o catálogo, `montador.html` é a montagem guiada e `simulador.html` é a montagem manual. As telas ficam dentro da pasta de cada entrega.
